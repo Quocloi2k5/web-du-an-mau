@@ -1,0 +1,99 @@
+/* FORM THÊM/SỬA SẢN PHẨM CHUNG */
+.addproduct {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    background-color: #f9f9f9;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.addproduct h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.addproduct .form-label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #444;
+}
+
+.addproduct .form-input,
+.addproduct .form-select,
+.addproduct textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.addproduct .form-input:focus,
+.addproduct .form-select:focus,
+.addproduct textarea:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.addproduct .form-button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.addproduct .form-button:hover {
+    background-color: #0056b3;
+}
+
+/* DARK THEME CHO .addproduct */
+body.dark-theme .addproduct {
+    background-color: #1f1f1f;
+    border-color: #444;
+    color: #eee;
+}
+
+body.dark-theme .addproduct h2 {
+    color: #fff;
+}
+
+body.dark-theme .addproduct .form-label {
+    color: #ccc;
+}
+
+body.dark-theme .addproduct .form-input,
+body.dark-theme .addproduct .form-select,
+body.dark-theme .addproduct textarea {
+    background-color: #2a2a2a;
+    border: 1px solid #555;
+    color: #eee;
+}
+
+body.dark-theme .addproduct .form-input:focus,
+body.dark-theme .addproduct .form-select:focus,
+body.dark-theme .addproduct textarea:focus {
+    border-color: #66b2ff;
+}
+
+body.dark-theme .addproduct .form-button {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+body.dark-theme .addproduct .form-button:hover {
+    background-color: #0b5ed7;
+}

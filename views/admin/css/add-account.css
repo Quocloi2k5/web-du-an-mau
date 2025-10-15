@@ -1,0 +1,92 @@
+.add-account-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.add-account-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+.add-account-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #555;
+}
+
+.add-account-container input[type="text"],
+.add-account-container input[type="email"],
+.add-account-container input[type="password"],
+.add-account-container select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.add-account-container input[type="text"]:focus,
+.add-account-container input[type="email"]:focus,
+.add-account-container input[type="password"]:focus,
+.add-account-container select:focus {
+    border-color: #0d6efd; /* bootstrap primary blue */
+    outline: none;
+    box-shadow: 0 0 5px rgba(13,110,253,0.5);
+}
+
+.add-account-container button {
+    width: 100%;
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-account-container button:hover {
+    background-color: #084dbc;
+}
+
+.add-account-container a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.add-account-container a:hover {
+    color: #084dbc;
+}
+/* nút thêm tài khoản */
+.btn-primary {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #084dbc;
+}

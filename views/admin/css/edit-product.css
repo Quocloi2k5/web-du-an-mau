@@ -1,0 +1,105 @@
+.edit-product-form {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #fafafa;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+}
+
+.edit-product-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.edit-product-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.edit-product-input,
+.edit-product-select,
+.edit-product-textarea {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.edit-product-input:focus,
+.edit-product-select:focus,
+.edit-product-textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.edit-product-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.edit-product-button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    transition: background-color 0.3s ease;
+}
+
+.edit-product-button:hover,
+.edit-product-button:focus {
+    background-color: #0056b3;
+    outline: none;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .edit-product-form {
+        background-color: #1e1e1e;
+        color: #ddd;
+        box-shadow: 0 0 15px rgba(255,255,255,0.1);
+    }
+    .edit-product-title {
+        color: #000000;
+    }
+    .edit-product-label {
+        color: #ccc;
+    }
+    .edit-product-input,
+    .edit-product-select,
+    .edit-product-textarea {
+        background-color: #333;
+        border: 1px solid #555;
+        color: #eee;
+    }
+    .edit-product-input:focus,
+    .edit-product-select:focus,
+    .edit-product-textarea:focus {
+        border-color: #3399ff;
+        outline: none;
+        background-color: #444;
+    }
+    .edit-product-button {
+        background-color: #3399ff;
+        color: #fff;
+    }
+    .edit-product-button:hover,
+    .edit-product-button:focus {
+        background-color: #1c6ed5;
+    }
+}

@@ -1,0 +1,160 @@
+/* File: PHP2/bai1/public/css/admin_categories.css */
+
+/* --- Light Mode Styles (Default) --- */
+.addcategories {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    color: #333; /* Default text color */
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; /* Smooth transition */
+}
+
+.addcategories h2,
+.addcategories h3 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    transition: color 0.3s ease, border-bottom-color 0.3s ease;
+}
+
+.addcategories form {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    background-color: #fff;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.addcategories input[type="text"] {
+    width: calc(100% - 22px); /* Adjust for padding and border */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff; /* Default input background */
+    color: #333; /* Default input text color */
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.addcategories button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.addcategories button[type="submit"]:hover {
+    background-color: #4cae4c;
+}
+
+.addcategories a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #337ab7; /* Default link color */
+    transition: color 0.3s ease;
+}
+
+.addcategories a:hover {
+    text-decoration: underline;
+}
+
+.addcategories table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    /* Borders handled by th/td */
+}
+
+.addcategories th,
+.addcategories td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #ddd; /* Default border color */
+    transition: border-bottom-color 0.3s ease;
+}
+
+.addcategories th {
+    background-color: #f2f2f2; /* Default header background */
+    color: #555; /* Default header text color */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.addcategories tr:hover {
+    background-color: #f5f5f5; /* Default hover background */
+    transition: background-color 0.3s ease;
+}
+
+.addcategories img {
+    vertical-align: middle;
+}
+
+
+/* --- Dark Mode Styles --- */
+/* Applied when the <html> or <body> element has the 'dark-mode' class */
+body.dark-theme .addcategories {
+    background-color: #2c2c2c; /* Darker background */
+    border-color: #555; /* Darker border */
+    color: #eee; /* Lighter text color */
+}
+
+body.dark-theme .addcategories h2,
+body.dark-theme .addcategories h3 {
+    color: #eee; /* Lighter heading color */
+    border-bottom-color: #555; /* Darker border */
+}
+
+body.dark-theme .addcategories form {
+    background-color: #3a3a3a; /* Darker form background */
+    border-color: #666; /* Darker border */
+}
+
+body.dark-theme .addcategories input[type="text"] {
+    background-color: #555; /* Darker input background */
+    border-color: #777; /* Darker border */
+    color: #eee; /* Lighter input text color */
+}
+
+/* Submit button can often remain the same color for consistency,
+   but you can adjust if needed */
+/*
+body.dark-theme .addcategories button[type="submit"] {
+    background-color: #4a90e2;
+}
+body.dark-theme .addcategories button[type="submit"]:hover {
+    background-color: #357ABD;
+}
+*/
+
+body.dark-theme .addcategories a {
+    color: #90caf9; /* Lighter link color for dark mode */
+}
+
+body.dark-theme .addcategories th,
+body.dark-theme .addcategories td {
+    border-bottom-color: #666; /* Darker table border */
+}
+
+body.dark-theme .addcategories th {
+    background-color: #444; /* Darker header background */
+    color: #eee; /* Lighter header text color */
+}
+
+body.dark-theme .addcategories tr:hover {
+    background-color: #555; /* Darker hover background */
+}
+
+/* Optional: Adjust table striping if using Bootstrap or similar */
+/*
+body.dark-theme .table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+*/

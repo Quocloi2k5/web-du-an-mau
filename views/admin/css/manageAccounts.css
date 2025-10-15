@@ -1,0 +1,72 @@
+.manageAccounts {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #222;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.manageAccounts th,
+.manageAccounts td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.manageAccounts th {
+    background-color: #007BFF;
+    color: white;
+    font-weight: 600;
+}
+
+.manageAccounts tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.manageAccounts tr:hover {
+    background-color: #e6f0ff;
+}
+
+.manageAccounts a {
+    color: #d9534f;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.manageAccounts a:hover,
+.manageAccounts a:focus {
+    color: #b52b27;
+    outline: none;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .manageAccounts {
+        background-color: #121212;
+        color: #ddd;
+        box-shadow: 0 0 15px rgba(255,255,255,0.1);
+    }
+    .manageAccounts th,
+    .manageAccounts td {
+        border-color: #444;
+    }
+    .manageAccounts th {
+        background-color: #0056b3;
+        color: #e0e0e0;
+    }
+    .manageAccounts tr:nth-child(even) {
+        background-color: #1c1c1c;
+    }
+    .manageAccounts tr:hover {
+        background-color: #003d99;
+    }
+    .manageAccounts a {
+        color: #ff6b6b;
+    }
+    .manageAccounts a:hover,
+    .manageAccounts a:focus {
+        color: #ff3b3b;
+    }
+}
