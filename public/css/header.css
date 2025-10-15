@@ -1,0 +1,120 @@
+/* Nút trên header: Trang chủ, Đăng nhập, Đăng ký, User dropdown, Admin */
+.header .main-header-nav .navbar-brand,
+.header .main-header-nav .navbar-nav .nav-link,
+.header .main-header-nav .navbar-nav .dropdown-toggle,
+.header .admin-menu a {
+    background: rgba(255,255,255,0.85);
+    color: #d32f2f !important;
+    border-radius: 18px;
+    padding: 6px 18px;
+    margin: 0 4px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px #0001;
+    display: inline-block;
+    text-decoration: none !important;
+}
+
+.header .main-header-nav .navbar-brand:hover,
+.header .main-header-nav .navbar-nav .nav-link:hover,
+.header .main-header-nav .navbar-nav .dropdown-toggle:hover,
+.header .main-header-nav .navbar-nav .show > .nav-link,
+.header .admin-menu a:hover {
+    background: #ffe0e3;
+    color: #b71c1c !important;
+}
+
+/* Dark mode: nền tối, chữ sáng */
+body.dark-theme .header .main-header-nav .navbar-brand,
+body.dark-theme .header .main-header-nav .navbar-nav .nav-link,
+body.dark-theme .header .main-header-nav .navbar-nav .dropdown-toggle,
+body.dark-theme .header .admin-menu a {
+    background: rgba(30,30,30,0.92);
+    color: #fff !important;
+    box-shadow: 0 2px 8px #fff1;
+}
+body.dark-theme #langDropdown {
+    background: linear-gradient(90deg, #222 60%, #333 100%);
+    color: #ffcc00;
+    border-color: #ffcc00;
+    box-shadow: 0 2px 12px #2228;
+}
+body.dark-theme #langDropdown:hover, body.dark-theme #langDropdown:focus {
+    background: linear-gradient(90deg, #333 60%, #222 100%);
+    color: #fffbe6;
+    border-color: #e53935;
+    box-shadow: 0 6px 24px #2228;
+}
+body.dark-theme .dropdown-menu[aria-labelledby="langDropdown"] {
+    background: #222;
+    border-color: #444;
+}
+body.dark-theme .dropdown-menu[aria-labelledby="langDropdown"] .dropdown-item {
+    color: #ffcc00;
+}
+body.dark-theme .dropdown-menu[aria-labelledby="langDropdown"] .dropdown-item.active,
+body.dark-theme .dropdown-menu[aria-labelledby="langDropdown"] .dropdown-item:hover {
+    background: #333;
+    color: #fffbe6;
+}
+
+body.dark-theme .header .main-header-nav .navbar-brand:hover,
+body.dark-theme .header .main-header-nav .navbar-nav .nav-link:hover,
+body.dark-theme .header .main-header-nav .navbar-nav .dropdown-toggle:hover,
+body.dark-theme .header .main-header-nav .navbar-nav .show > .nav-link,
+body.dark-theme .header .admin-menu a:hover {
+    background: #333;
+    color: #ffcc00 !important;
+}
+
+/* Nút dark mode luôn có nền nổi bật */
+#toggle-theme {
+    background: rgba(255,255,255,0.85);
+    color: #d32f2f;
+    border-radius: 18px;
+    border: none;
+    padding: 7px 20px;
+    margin-left: 8px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px #0001;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+#toggle-theme:hover {
+    background: #ffe0e3;
+    color: #b71c1c;
+}
+body.dark-theme #toggle-theme {
+    background: rgba(30,30,30,0.92);
+    color: #ffcc00;
+    box-shadow: 0 2px 8px #fff1;
+}
+body.dark-theme #toggle-theme:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* ===== HEADER NAVBAR ===== */
+.header .main-header-nav,
+.header nav.navbar {
+    top: unset;
+    z-index: 1030;
+    background-color: yellow;
+    box-shadow: 0 2px 5px rgba(0, 200, 245, 0.1);
+}
+
+.logo {
+    max-width: 24.5%;
+    background-color: yellow;
+    object-fit: contain;
+}
+.container-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    margin: 0 auto;
+    padding: 0 1px;
+}

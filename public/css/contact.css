@@ -1,0 +1,102 @@
+.contact {
+    background: #fff;
+    color: #232323;
+}
+.contact-title {
+    color: #e53935;
+    text-shadow: 0 2px 8px #ffe0e3;
+    font-weight: bold;
+}
+.contact-form {
+    background: #f8f9fa;
+}
+.contact-info-box {
+    background: #fff;
+}
+.contact-input {
+    background: #fff;
+    color: #232323;
+}
+.contact-btn {
+    background: linear-gradient(90deg, #ff7675 60%, #ffe082 100%);
+    color: #232323;
+    border: none;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+.contact-btn:hover {
+    background: linear-gradient(90deg, #ffe082 60%, #ff7675 100%);
+    color: #fff;
+}
+.contact a {
+    color: #e53935;
+    text-decoration: underline dotted #ff7675;
+}
+.contact a:hover {
+    color: #ff7675;
+    text-decoration: underline solid #ffe082;
+}
+.contact-icon {
+    color: #e53935;
+}
+.contact-alert {
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 16px #0001;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .contact {
+        background: #232323 !important;
+        color: #fff !important;
+    }
+    .contact-title {
+        color: #ffe082 !important;
+        text-shadow: 0 2px 8px #232323, 0 0 8px #fff1, 0 2px 0 #ffc10755;
+    }
+    .contact-form {
+        background: #2d2d2d !important;
+        color: #fff !important;
+        border: 1.5px solid #ffe08233;
+        box-shadow: 0 2px 16px #000a;
+    }
+    .contact-info-box {
+        background: #232323 !important;
+        color: #ffe082 !important;
+        border: 1.5px solid #ff767533;
+        box-shadow: 0 2px 16px #000a;
+    }
+    .contact-input {
+        background: #232323 !important;
+        color: #fff !important;
+        border: 1px solid #ffe08255;
+    }
+    .contact-btn {
+        background: linear-gradient(90deg, #ff7675 60%, #ffe082 100%);
+        color: #232323 !important;
+        border: none !important;
+        font-weight: bold;
+    }
+    .contact-btn:hover {
+        background: linear-gradient(90deg, #ffe082 60%, #ff7675 100%);
+        color: #fffbe6 !important;
+    }
+    .contact a, .contact a:visited {
+        color: #ffe082 !important;
+        text-decoration: underline dotted #ff7675;
+    }
+    .contact a:hover {
+        color: #ff7675 !important;
+        text-decoration: underline solid #ffe082;
+    }
+    .contact-icon {
+        color: #ffe082 !important;
+    }
+    .contact-alert {
+        background: #2d2d2d !important;
+        color: #ffe082 !important;
+        border: 1.5px solid #ffe08255;
+        box-shadow: 0 2px 16px #000a;
+    }
+}

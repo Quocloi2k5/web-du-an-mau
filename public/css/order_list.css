@@ -1,0 +1,125 @@
+.orderList {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 24px 32px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.orderList h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #d32f2f;
+    font-size: 26px;
+}
+
+.orderList .cart-nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+.cartbtn {
+    background-color: #ff7043;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.cartbtn:hover {
+    background-color: #f4511e;
+}
+
+.orderList table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.orderList th, .orderList td {
+    border: 1px solid #ddd;
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.orderList thead {
+    background-color: #fbe9e7;
+}
+
+.orderList th {
+    color: #b71c1c;
+}
+
+.orderList tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.btn-cancel {
+    padding: 6px 12px;
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-cancel:hover {
+    background-color: #b71c1c;
+}
+
+.orderList a {
+    color: #1976d2;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.orderList a:hover {
+    text-decoration: underline;
+}
+body.dark-theme .orderList {
+    background-color: #2e2e2e;
+    color: #eee;
+}
+
+body.dark-theme .orderList table {
+    border-color: #444;
+}
+
+body.dark-theme .orderList th,
+body.dark-theme .orderList td {
+    border-color: #555;
+}
+
+body.dark-theme .orderList thead {
+    background-color: #444;
+    color: #ffccbc;
+}
+
+body.dark-theme .orderList tbody tr:nth-child(even) {
+    background-color: #3a3a3a;
+}
+
+body.dark-theme .cartbtn {
+    background-color: #ef6c00;
+    color: #fff;
+}
+
+body.dark-theme .btn-cancel {
+    background-color: #e53935;
+}
+
+body.dark-theme .btn-cancel:hover {
+    background-color: #d32f2f;
+}
+
+body.dark-theme .orderList a {
+    color: #64b5f6;
+}

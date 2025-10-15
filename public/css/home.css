@@ -1,0 +1,473 @@
+/* Style cho form tìm kiếm */
+.custom-search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin: 24px auto 32px auto;
+    background: #fff;
+    border-radius: 32px;
+    box-shadow: 0 2px 12px #0001;
+    padding: 6px 10px;
+    max-width: 420px;
+}
+
+.custom-search-form input[type="text"] {
+    border: none;
+    outline: none;
+    padding: 10px 16px;
+    border-radius: 32px 0 0 32px;
+    font-size: 1rem;
+    background: transparent;
+    flex: 1;
+    min-width: 0;
+}
+
+.custom-search-form button {
+    border: none;
+    background: #388e3c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 0 32px 32px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px #388e3c22;
+}
+
+.custom-search-form button:hover {
+    background: #256029;
+}
+
+/* Style cho carousel banner */
+.custom-banner {
+    height: 300px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.carousel-indicators {
+    bottom: 80px;
+}
+.custom-banner-carousel img {
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+}
+
+/* Mũi tên carousel */
+.custom-banner-carousel .carousel-control-prev-icon,
+.custom-banner-carousel .carousel-control-next-icon {
+    filter: invert(1);
+    transition: filter 0.3s ease;
+}
+
+.custom-banner-carousel .carousel-control-prev,
+.custom-banner-carousel .carousel-control-next {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* Style cho thẻ category */
+.custom-category-card {
+    text-align: center;
+    background: #fffefe;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.custom-category-card:hover {
+    transform: scale(1.05);
+    background-color: #eef;
+}
+
+.custom-category-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.custom-category-card p {
+    font-weight: 600;
+    font-size: 14px;
+    margin: 0;
+    color: #333;
+}
+
+/* Dark Theme cho thẻ category */
+body.dark-theme .custom-category-card {
+    background-color: #2a2a2a;
+    border: 1px solid #555;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .custom-category-card:hover {
+    background-color: #444;
+    transform: scale(1.05);
+}
+
+body.dark-theme .custom-category-card p {
+    color: #eee;
+}
+
+/* Style cho thẻ sản phẩm */
+.section-title {
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    left: -6px;
+    background: #e53935;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 0 6px 6px 0;
+    box-shadow: 0 2px 8px #0003;
+    z-index: 10;
+    transform: rotate(-5deg);
+}
+
+.product-card {
+    width: 180px;
+    height: 340px;
+    text-align: center;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-card h4,
+.product-card .product-name {
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #333;
+}
+
+.product-card p,
+.product-card .product-price{
+    font-size: 14px;
+    color: #000000;
+    font-weight: bold;
+    margin: 5px 0 10px;
+}
+
+/* Dark Theme cho thẻ sản phẩm */
+body.dark-theme .product-card {
+    background-color: #2a2a2a;
+    border: 1px solid #555;
+    color: #eee;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .product-card:hover {
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.15);
+}
+
+body.dark-theme .product-card h4,
+body.dark-theme .product-card .product-name {
+    color: #eee;
+}
+
+body.dark-theme .product-card p,
+body.dark-theme .product-card .product-price{
+    color: #ffffff;
+}
+
+/* TOP sản phẩm bán chạy */
+.top-product-highlight {
+    background: linear-gradient(120deg, #fffbe6 0%, #ffe0e3 100%);
+    border: 2px solid #ffbaba;
+    box-shadow: 0 8px 32px #e5393522, 0 1.5px 8px #0001;
+    position: relative;
+}
+.ribbon {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #e5393522;
+    font-size: 1rem;
+}
+.product-card.shadow:hover {
+    transform: scale(1.04) translateY(-8px);
+    box-shadow: 0 12px 32px #e5393533, 0 2px 12px #0002;
+    z-index: 2;
+}
+
+/* ==== ĐẨY DANH SÁCH SẢN PHẨM TRÁNH BANNER TRÁI ==== */
+.products-main-area {
+    padding-left: 120px; /* Giảm lại cho cân đối với banner trái */
+    padding-right: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    transition: padding 0.3s;
+}
+@media (max-width: 1200px) {
+    .products-main-area {
+        padding-left: 80px;
+        max-width: 100%;
+    }
+}
+@media (max-width: 992px) {
+    .products-main-area {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+/* Card sản phẩm to hơn và đẹp hơn */
+.product-card {
+    width: 230px;
+    height: 380px;
+    padding: 16px 10px;
+    font-size: 1.08rem;
+}
+.product-card img {
+    height: 180px;
+    border-radius: 10px;
+}
+
+/* Căn giữa danh sách sản phẩm */
+#searchResult {
+    justify-content: center !important;
+    padding-left: 0 !important;
+    margin-left: 0;
+    margin-right: 0;
+}
+/* Danh mục sản phẩm */
+.product-category-section {
+    background-color: floralwhite;
+    border-radius: 28px;
+    box-shadow: 0 8px 48px #e5393522;
+    padding: 48px 24px 36px 24px;
+    margin-bottom: 48px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-category-section .row {
+    --bs-gutter-x: 2.5rem;
+    --bs-gutter-y: 2.5rem;
+}
+
+.product-category-section .custom-category-card {
+    background: rgba(255,255,255,0.96);
+    border: 3px solid #e53935;
+    box-shadow: 0 4px 18px #e5393522;
+    position: relative;
+    z-index: 1;
+    transition: background 0.2s, box-shadow 0.2s, border-color 0.2s, transform 0.18s;
+    padding: 28px 10px 18px 10px;
+    border-radius: 18px;
+    min-width: 170px;
+    max-width: 210px;
+    min-height: 210px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.product-category-section .custom-category-card:hover {
+    background: #fffbe6;
+    border-color: #fbc02d;
+    box-shadow: 0 12px 32px #e5393522;
+    transform: scale(1.09) translateY(-6px);
+}
+.product-category-section .custom-category-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 14px;
+    border: 3px solid #fbc02d;
+    background: #fffbe6;
+    box-shadow: 0 2px 12px #e5393522;
+    margin-bottom: 14px;
+}
+.product-category-section .custom-category-card p {
+    color: #b71c1c;
+    font-weight: bold;
+    text-shadow: 0 2px 8px #fff8;
+    font-size: 1.15rem;
+    margin-top: 6px;
+    margin-bottom: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Dark theme cho nền giáng sinh */
+body.dark-theme .product-category-section {
+    background: url('https://th.bing.com/th/id/OIP.byJuzWfbsNF11aD-Cy29lAHaEK?w=1920&h=1080&rs=1&pid=ImgDetMain') center/cover no-repeat, #222;
+}
+body.dark-theme .product-category-section .custom-category-card {
+    background: rgba(34,34,34,0.96);
+    border: 3px solid #fbc02d;
+    color: #fff;
+}
+body.dark-theme .product-category-section .custom-category-card p {
+    color: #fffbe6;
+    text-shadow: 0 2px 8px #e53935;
+}
+.promotion-container {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.promotion-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.banner-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.banner-list img {
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.banner-list img:hover {
+    transform: scale(1.05);
+}
+
+/* Benefits Section */
+.benefit-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.benefit-item {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.benefit-item img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.benefit-item h4 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.benefit-item p {
+    font-size: 14px;
+    color: #555;
+}
+.shimmer-text {
+    background: linear-gradient(90deg, #fff, #ffc107, #fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmerText 2s infinite;
+    background-size: 200% auto;
+}
+@keyframes shimmerText {
+    0% { background-position: 200% center; }
+    100% { background-position: -200% center; }
+}
+
+/* Shimmer overlay */
+.shimmer-overlay {
+    background: radial-gradient(circle, rgba(255,255,255,0.15), transparent 70%);
+    animation: shimmerOverlay 4s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+@keyframes shimmerOverlay {
+    0% { transform: translateX(-100%) rotate(0deg); }
+    100% { transform: translateX(100%) rotate(0deg); }
+}
+body.dark-theme .promotion-container {
+    background-color: #1e1e1e;
+}
+
+body.dark-theme .promotion-container h2 {
+    color: #fffbe6;
+}
+body.dark-theme .banner-list img {
+    filter: brightness(0.9);
+}
+body.dark-theme .benefit-item {
+    background-color: #2a2a2a;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .benefit-item h4 {
+    color: #fffbe6;
+}
+
+body.dark-theme .benefit-item p {
+    color: #ccc;
+}
+
+body.dark-theme .benefit-item img {
+    filter: brightness(0.9);
+}
+.text-home{
+    color: #000;
+    margin-top: 15px;
+}
+body.dark-theme .text-home {
+    color: #fffbe6;
+    text-shadow: 0 2px 8px #e53935;
+}

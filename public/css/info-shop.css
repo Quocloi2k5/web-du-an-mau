@@ -1,0 +1,56 @@
+/* Light mode */
+.shop-info {
+    background: #fff;
+    color: #232323;
+}
+.shop-info-title {
+    color: #e53935;
+    text-shadow: 0 2px 8px #ffe0e3;
+    font-weight: bold;
+}
+.shop-info-img {
+    border: 4px solid #ffc107;
+    background: #fff;
+}
+.shop-info-btn {
+    background: linear-gradient(90deg, #ff7675 60%, #ffe082 100%);
+    color: #232323;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 6px 24px #0001;
+}
+.shop-info-btn:hover {
+    background: linear-gradient(90deg, #ffe082 60%, #ff7675 100%);
+    color: #fff;
+}
+.shop-info-card {
+    background: #fff;
+    border: 2px solid #ffe08233;
+    box-shadow: 0 2px 16px #0001;
+    color: #232323;
+    border-radius: 1rem;
+}
+.shop-info-card .card-body {
+    background: #fff;
+    border-radius: 1rem;
+}
+.shop-info-contact {
+    background: #f8f9fa;
+    border-left: 10px solid #ff7675;
+    color: #232323;
+}
+.shop-info-contact-title {
+    color: #1e88e5;
+}
+.shop-info-contact a {
+    color: #e53935;
+    text-decoration: underline dotted #ff7675;
+}
+.shop-info-contact a:hover {
+    color: #ff7675;
+    text-decoration: underline solid #ffe082;
+}
+.shop-info-thank .shop-info-title {
+    color: #43a047;
+    text-shadow: 0 2px 8px #c8e6c9;
+}

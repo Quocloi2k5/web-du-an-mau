@@ -1,0 +1,234 @@
+.forgot-password-container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 32px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.forgot-password-form h2 {
+    text-align: center;
+    color: #d32f2f;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+
+.forgot-password-form .form-group {
+    margin-bottom: 20px;
+}
+
+.forgot-password-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.forgot-password-form input[type="email"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.forgot-password-form input[type="email"]:focus {
+    border-color: #ff7043;
+    outline: none;
+}
+
+.forgot-password-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.forgot-password-form button:hover {
+    background-color: #e64a19;
+}
+
+.forgot-password-form p {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.forgot-password-form a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.forgot-password-form a:hover {
+    text-decoration: underline;
+}
+
+.message {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 10px;
+    margin-bottom: 16px;
+    color: #856404;
+    border-radius: 6px;
+    text-align: center;
+}
+body.dark-theme .forgot-password-container {
+    background-color: #2e2e2e;
+    color: #eee;
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .forgot-password-form label {
+    color: #ccc;
+}
+
+body.dark-theme .forgot-password-form input[type="email"] {
+    background-color: #444;
+    color: #eee;
+    border-color: #666;
+}
+
+body.dark-theme .forgot-password-form input[type="email"]:focus {
+    border-color: #ffccbc;
+}
+
+body.dark-theme .forgot-password-form button {
+    background-color: #ff7043;
+    color: #fff;
+}
+
+body.dark-theme .forgot-password-form a {
+    color: #64b5f6;
+}
+
+body.dark-theme .message {
+    background-color: #3e3e3e;
+    border-color: #666;
+    color: #ffc107;
+}
+.reset-password-container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 32px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.reset-password-form h2 {
+    text-align: center;
+    color: #388e3c;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+
+.reset-password-form .form-group {
+    margin-bottom: 20px;
+}
+
+.reset-password-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.reset-password-form input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.reset-password-form input[type="password"]:focus {
+    border-color: #81c784;
+    outline: none;
+}
+
+.reset-password-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #388e3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.reset-password-form button:hover {
+    background-color: #2e7d32;
+}
+
+.reset-password-form p {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.reset-password-form a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.reset-password-form a:hover {
+    text-decoration: underline;
+}
+
+.reset-password-form .message {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 10px;
+    margin-bottom: 16px;
+    color: #856404;
+    border-radius: 6px;
+    text-align: center;
+}
+body.dark-theme .reset-password-container {
+    background-color: #2e2e2e;
+    color: #eee;
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .reset-password-form label {
+    color: #ccc;
+}
+
+body.dark-theme .reset-password-form input[type="password"] {
+    background-color: #444;
+    color: #eee;
+    border-color: #666;
+}
+
+body.dark-theme .reset-password-form input[type="password"]:focus {
+    border-color: #a5d6a7;
+}
+
+body.dark-theme .reset-password-form button {
+    background-color: #66bb6a;
+    color: #fff;
+}
+
+body.dark-theme .reset-password-form a {
+    color: #64b5f6;
+}
+
+body.dark-theme .reset-password-form .message {
+    background-color: #3e3e3e;
+    border-color: #666;
+    color: #ffc107;
+}

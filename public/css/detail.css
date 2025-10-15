@@ -1,0 +1,133 @@
+/* Container chính */
+.detail-detail {
+    display: flex;
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    font-family: Arial, sans-serif;
+}
+
+/* Wrapper ảnh */
+.detail-image-wrapper {
+    flex-shrink: 0;
+    width: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Ảnh sản phẩm */
+.detail-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+    display: block;
+}
+
+/* Thông tin sản phẩm */
+.detail-info {
+    flex: 1;
+    color: #222;
+}
+
+/* Tiêu đề sản phẩm */
+.detail-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Giá sản phẩm */
+.detail-price {
+    font-size: 22px;
+    color: #d9534f;
+    margin-bottom: 10px;
+}
+
+/* Thông tin meta */
+.detail-meta {
+    margin: 6px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Mô tả */
+.detail-description {
+    margin: 15px 0;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Nút mua hàng */
+.buy-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #218838;
+}
+
+/* Link quay lại */
+.back-link {
+    margin-top: 20px;
+}
+
+.back-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* ========== Dark Mode ========== */
+body.dark-theme .detail-detail {
+    background-color: #000000;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+    color: #ddd;
+}
+
+body.dark-theme .detail-info {
+    color: #eee;
+}
+
+body.dark-theme .detail-meta {
+    color: #bbb;
+}
+
+body.dark-theme .detail-price {
+    color: #ff6b6b;
+}
+
+body.dark-theme .detail-description {
+    color: #ccc;
+}
+
+body.dark-theme .buy-button {
+    background-color: #3cb371;
+}
+
+body.dark-theme .buy-button:hover {
+    background-color: #2e8b57;
+}
+
+body.dark-theme .back-link a {
+    color: #66b2ff;
+}
+
+body.dark-theme .back-link a:hover {
+    color: #99ccff;
+}

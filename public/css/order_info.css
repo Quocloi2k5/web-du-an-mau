@@ -1,0 +1,87 @@
+.orderInfo {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 24px 32px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.orderInfo h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #c62828;
+    text-align: center;
+}
+
+.orderInfo p {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #444;
+}
+
+.orderInfo table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.orderInfo th,
+.orderInfo td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 15px;
+}
+
+.orderInfo th {
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+.orderInfo tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.orderInfo strong {
+    color: #222;
+}
+
+.orderInfo a {
+    display: inline-block;
+    margin-top: 24px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #d32f2f;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.orderInfo a:hover {
+    background-color: #b71c1c;
+}
+body.dark-theme .orderInfo {
+    background-color: #2c2c2c;
+    color: #eee;
+}
+
+body.dark-theme .orderInfo th {
+    background-color: #444;
+    color: #fff;
+}
+
+body.dark-theme .orderInfo td {
+    border-color: #555;
+}
+
+body.dark-theme .orderInfo a {
+    background-color: #ef5350;
+    color: #000;
+}
+
+body.dark-theme .orderInfo a:hover {
+    background-color: #ff867c;
+}
